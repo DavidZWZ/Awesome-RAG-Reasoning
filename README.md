@@ -343,6 +343,7 @@ Guidelines for contributing to this repository and adding citation information.
 #### Graph-based
 
 ##### Walk-on-Graph
+- (arXiv 2026) **Ontology-RAG: Zero-LLM-Index Subject-Document Ontologies and Receiver-Typed VirtualSet Traversal for Multi-Hop Reasoning** [[Paper]](https://arxiv.org/abs/2612.05414) [[Code]](https://github.com/WillCaptain/Ontology-RAG) ![GitHub Repo stars](https://img.shields.io/github/stars/WillCaptain/Ontology-RAG?style=social)
 - (arXiv 2026) **RAGU: A Multi-Step GraphRAG Engine with a Compact Domain-Adapted LLM** [[Paper]](https://arxiv.org/abs/2607.11683) [[Code]](https://github.com/RaguTeam/RAGU) ![GitHub Repo stars](https://img.shields.io/github/stars/RaguTeam/RAGU?style=social)
 - (ICML 2026) **RSF-GLLM: Bridging the Semantic Gap in Multi-Hop Knowledge Graph QA via Recurrent Soft-Flow and Decoupled LLM Generation** [[Paper]](https://arxiv.org/abs/2607.06527)
 - (arXiv 2026) **MAGE-RAG: Multigranular Adaptive Graph Evidence for Agentic Multimodal RAG in Long-Document QA** [[Paper]](https://arxiv.org/abs/2606.15906)
