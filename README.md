@@ -405,6 +405,7 @@ Guidelines for contributing to this repository and adding citation information.
 #### Single-Agent
 
 ##### Prompting
+- (arXiv 2026) **EviLoom: Query-Time Evidence Weaving from Multimodal Memory** [[Paper]](https://arxiv.org/abs/2612.26268) [[Code]](https://github.com/Danielxu0208/EviLoom) ![GitHub Repo stars](https://img.shields.io/github/stars/Danielxu0208/EviLoom?style=social)
 - (arXiv 2026) **Beyond Parallel Sampling: Diverse Query Initialization for Agentic Search** [[Paper]](https://arxiv.org/abs/2606.17209) [[Code]](https://github.com/cxcscmu/diverse-query-initialization) ![GitHub Repo stars](https://img.shields.io/github/stars/cxcscmu/diverse-query-initialization?style=social)
 - (arXiv 2026) **FineVerify: Scaling Test-Time Compute with Fine-Grained Self-Verification for Agentic Search** [[Paper]](https://arxiv.org/abs/2606.00660) [[Code]](https://github.com/XuZhao0/fineverify) ![GitHub Repo stars](https://img.shields.io/github/stars/XuZhao0/fineverify?style=social)
 - (arXiv 2026) **Rethinking Agentic Search with Pi-Serini: Is Lexical Retrieval Sufficient?** [[Paper]](https://arxiv.org/abs/2605.10848) [[Code]](https://github.com/justram/pi-serini) ![GitHub Repo stars](https://img.shields.io/github/stars/justram/pi-serini?style=social)
