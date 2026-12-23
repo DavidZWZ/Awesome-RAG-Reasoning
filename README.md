@@ -168,6 +168,7 @@ Guidelines for contributing to this repository and adding citation information.
 
 ### Integration Enhancement
 
+- (arXiv 2026) **Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails** [[Paper]](https://arxiv.org/abs/2612.11826)
 - (arXiv 2026) **Trust Before Fusion: QIMG-7 and Source-Aware Resolution for Polluted Multimodal RAG** [[Paper]](https://arxiv.org/abs/2607.10798)
 - (arXiv 2026) **MIRAGE: Defending Long-Form RAG Against Misinformation Pollution** [[Paper]](https://arxiv.org/abs/2607.05069) [[Code]](https://github.com/SaadElDine/MIRAGE) ![GitHub Repo stars](https://img.shields.io/github/stars/SaadElDine/MIRAGE?style=social)
 - (arXiv 2026) **SHIFT: Gate-Modulated Activation Steering for Knowledge Conflict Mitigation in Retrieval-Augmented Generation** [[Paper]](https://arxiv.org/abs/2606.27786) [[Code]](https://github.com/OpenBMB/SHIFT) ![GitHub Repo stars](https://img.shields.io/github/stars/OpenBMB/SHIFT?style=social)
